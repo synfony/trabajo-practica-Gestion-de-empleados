@@ -1,0 +1,4 @@
+/home/Coder/Escritorio/trabajo practica/obj/Debug/net8.0/trabajo practica.GeneratedMSBuildEditorConfig.editorconfig
+/home/Coder/Escritorio/trabajo practica/obj/Debug/net8.0/trabajo practica.AssemblyInfoInputs.cache
+/home/Coder/Escritorio/trabajo practica/obj/Debug/net8.0/trabajo practica.AssemblyInfo.cs
+/home/Coder/Escritorio/trabajo practica/obj/Debug/net8.0/trabajo practica.csproj.CoreCompileInputs.cache
